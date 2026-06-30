@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S2G Comércio Eletrônico | Aparelhos e Assistência</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#1E3A8A', // Azul escuro corporativo
+                            light: '#3B82F6', // Azul claro para destaques
+                            green: '#25D366'  // Verde WhatsApp
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <header class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <i class="fa-solid fa-mobile-screen text-brand-blue text-3xl mr-2"></i>
+                    <h1 class="font-bold text-2xl text-brand-blue tracking-tight">S2G</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#servicos" class="text-gray-600 hover:text-brand-light font-medium transition-colors">Serviços</a>
+                    <a href="#produtos" class="text-gray-600 hover:text-brand-light font-medium transition-colors">Produtos</a>
+                </div>
+                <div>
+                    <a href="https://wa.me/5511958154369?text=Olá,%20gostaria%20de%20atendimento!" target="_blank" class="bg-brand-green hover:bg-green-600 text-white px-5 py-2.5 rounded-full font-medium transition-all shadow-md flex items-center">
+                        <i class="fa-brands fa-whatsapp text-xl mr-2"></i>
+                        <span class="hidden sm:inline">(11) 95815-4369</span>
+                        <span class="sm:hidden">Contato</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="mt-20 bg-brand-blue text-white py-20 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center">
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight">
+                    Tecnologia e Assistência em <span class="text-blue-300">um só lugar.</span>
+                </h2>
+                <p class="text-lg md:text-xl text-blue-100 mb-8 max-w-2xl mx-auto lg:mx-0">
+                    Na S2G Comércio Eletrônico, você encontra os melhores aparelhos, acessórios de alta qualidade e uma assistência técnica especializada pronta para te atender.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="https://wa.me/5511958154369?text=Olá,%20preciso%20de%20um%20orçamento!" target="_blank" class="bg-brand-green hover:bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg transition-colors shadow-lg flex items-center justify-center">
+                        <i class="fa-brands fa-whatsapp mr-2 text-2xl"></i> Fale com um Especialista
+                    </a>
+                </div>
+            </div>
+            <div class="hidden lg:flex lg:w-1/2 justify-center mt-12 lg:mt-0">
+                <i class="fa-solid fa-microchip text-[12rem] text-blue-400 opacity-80 hover:scale-105 transition-transform duration-500"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Nossos Serviços</h2>
+                <div class="w-24 h-1 bg-brand-light mx-auto rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-xl transition-shadow text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-mobile-screen-button text-2xl text-brand-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Venda de Aparelhos</h3>
+                    <p class="text-gray-600">Trabalhamos com os melhores smartphones e dispositivos do mercado para atender a sua necessidade.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-xl transition-shadow text-
+                  
